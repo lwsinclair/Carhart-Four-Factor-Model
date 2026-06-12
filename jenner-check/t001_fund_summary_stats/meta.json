@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_fund_summary_stats",
+  "source_file": "Carhart4FactorModel.sas",
+  "source_blob_sha": "890c197cda44dd688683ff4783956a6b2ee06545",
+  "source_commit": "8b53c7337770b5d63edabbe60644ca931c1110c0",
+  "tier": "real_data",
+  "notes": "Replicates Table 1 fund summary statistics section (lines 1-210): fund count, average TNA, expense ratio, flow, turnover, and load percentage. Mock CRSP mutual fund data (fundsummary, monthlyreturn, rearload, frontload) substituted for external LIBNAME data.*. All PROC MEANS, PROC SQL, and DATA step logic is verbatim from Carhart4FactorModel.sas."
+}

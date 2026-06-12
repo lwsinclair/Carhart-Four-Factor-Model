@@ -1,0 +1,15 @@
+                                  Table 1: Average Fund Count, TNA, and Expense Ratio                                   
+
+_FREQ_  AVG_COUNT  AVG_TNA  AVG_EXP
+     2          2      549  0.01205
+
+                                           Table 1: Average Flow and Turnover                                           
+
+_FREQ_      AVG_FLOW     AVG_MTURN
+     1  -0.320641839  0.6496790805
+
+                                             Table 1: Fund Load Statistics                                              
+
+FUNDNO  LOAD_COUNT  LOAD_PCT
+     2           3       1.5
+

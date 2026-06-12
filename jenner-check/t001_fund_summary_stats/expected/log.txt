@@ -1,0 +1,236 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA fundsummary
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote fundsummary (15 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA monthlyreturn
+
+NOTE: Processing inline DATALINES (48 lines)
+
+NOTE: Read 48 rows from DATALINES.
+NOTE: Wrote monthlyreturn (48 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rearload
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote rearload (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA frontload
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote frontload (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA fundsum
+
+
+NOTE: Read 15 rows from fundsummary.
+NOTE: Wrote fundsum (15 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 15 rows from .
+NOTE: Wrote  (15 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA fundno
+
+
+NOTE: Read 15 rows from fundsum.
+NOTE: Wrote fundno (15 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 15 rows from .
+NOTE: Wrote  (15 rows, 1 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA monthret
+
+
+NOTE: Read 48 rows from monthlyreturn.
+NOTE: Wrote monthret (48 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 48 rows from .
+NOTE: Wrote  (48 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset annret has 4 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA annret
+
+
+NOTE: Read 4 rows from annret.
+NOTE: Wrote annret (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA fundsum
+
+NOTE: Stream 1 processed 15 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 4 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote fundsum (4 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table fund_count created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table summary created.
+NOTE: PROC SQL statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset avg_count_tna_exp has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA fundsum1
+
+
+NOTE: Read 4 rows from fundsum.
+NOTE: Wrote fundsum1 (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 4 rows from .
+NOTE: Wrote  (4 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA for_flow
+
+NOTE: Stream 1 processed 4 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 4 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote for_flow (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA for_flow
+
+
+NOTE: Read 2 rows from for_flow.
+NOTE: Wrote for_flow (2 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table flow_cros_avg created.
+NOTE: PROC SQL statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset avg_flow_Mturn has 1 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA rearloadfilt
+
+
+NOTE: Read 5 rows from rearload.
+NOTE: Wrote rearloadfilt (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 5 rows from .
+NOTE: Wrote  (5 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA frontloadfilt
+
+
+NOTE: Read 5 rows from frontload.
+NOTE: Wrote frontloadfilt (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 5 rows from .
+NOTE: Wrote  (5 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset rear has 5 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset front has 5 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA load
+
+NOTE: Stream 1 processed 5 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 5 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote load (5 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA load
+
+NOTE: Stream 1 processed 15 rows, max BY-group size: 3 (O(1) memory verified)
+NOTE: Stream 2 processed 5 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote load (15 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset totalload has 5 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA withload
+
+
+NOTE: Read 5 rows from totalload.
+NOTE: Wrote withload (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table load_count created.
+NOTE: Table load_pct created.
+NOTE: PROC SQL statement used.
+NOTE: DATA load_pct
+
+
+NOTE: Read 1 rows from load_pct.
+NOTE: Wrote load_pct (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=avg_count_tna_exp
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables
+NOTE: PROC PRINT data=avg_flow_Mturn
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables
+NOTE: PROC PRINT data=load_pct
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables

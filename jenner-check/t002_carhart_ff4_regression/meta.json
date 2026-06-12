@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_carhart_ff4_regression",
+  "source_file": "Carhart4FactorModel.sas",
+  "source_blob_sha": "890c197cda44dd688683ff4783956a6b2ee06545",
+  "source_commit": "8b53c7337770b5d63edabbe60644ca931c1110c0",
+  "tier": "real_data",
+  "notes": "Replicates Table 3 Carhart four-factor regression section (lines 213-505): PROC RANK for prior-year return deciles, portfolio return aggregation, CAPM and Carhart 4-factor PROC REG by decile. Mock annual return, monthly return, Fama-French 4-factor, and CRSP VW index data substituted for external LIBNAME data.*. Core PROC RANK and PROC REG logic verbatim from Carhart4FactorModel.sas."
+}
